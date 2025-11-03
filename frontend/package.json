@@ -2,10 +2,7 @@
   "name": "ecoroute-frontend",
   "version": "1.0.0",
   "private": true,
-<<<<<<< HEAD
   "type": "module",
-=======
->>>>>>> d41273d9be84a08bfe7927789af85a33888164e0
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -14,7 +11,6 @@
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-<<<<<<< HEAD
     "react-leaflet": "^4.2.1",
     "leaflet": "^1.9.4",
     "recharts": "^2.9.0"
@@ -22,14 +18,5 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^4.0.0",
     "vite": "^4.4.9"
-=======
-    "leaflet": "^1.9.4",
-    "chart.js": "^4.4.0",
-    "react-chartjs-2": "^5.2.0"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "^4.0.0",
-    "vite": "^5.1.0"
->>>>>>> d41273d9be84a08bfe7927789af85a33888164e0
   }
 }

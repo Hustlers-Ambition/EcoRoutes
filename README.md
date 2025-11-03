@@ -14,7 +14,8 @@ This package runs locally (no Docker) and shows two real routes from OSRM:
 ```bash
 cd ml_service
 python -m venv .venv
-source .venv/bin/activate   # Windows: .venv\Scripts\Activate.ps1 (PowerShell) or activate.bat (cmd)
+source .venv/bin/activate   # Windows: .venv\Scripts\Activate.ps1 (PowerShell) or activate.bat (cmd) >> source .venv/Scripts/activate
+
 pip install -r requirements.txt
 python train_model.py
 uvicorn app:app --reload --port 8000
